@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ayden's Potbelly</title>
+<meta name="claude:search" content="A single-page brand website for a drink company called Ayden's Potbelly. It has a bold hero with a bottle illustration, a flavor lineup you can switch between, a short brand story and a stockist signup form. Dark, warm amber and cream design. Also known as a beverage brand landing page.">
+<style>
+  :root { --bg:#1a0f0a; --amber:#f2a33a; --cream:#fff3dc; --red:#c8452d; --c:#f2a33a; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:Georgia,'Times New Roman',serif; background:var(--bg); color:var(--cream); line-height:1.6; }
+  a { color:inherit; text-decoration:none; }
+  nav { display:flex; justify-content:space-between; align-items:center; padding:1.2rem 6%; position:sticky; top:0; background:#1a0f0ae6; backdrop-filter:blur(8px); z-index:10; }
+  .logo { font-size:1.4rem; font-weight:bold; letter-spacing:.04em; color:var(--amber); }
+  nav ul { display:flex; gap:1.6rem; list-style:none; font-family:system-ui,sans-serif; font-size:.95rem; }
+  nav ul a:hover { color:var(--amber); }
+  .hero { display:grid; grid-template-columns:1.1fr .9fr; align-items:center; gap:2rem; padding:4rem 6% 5rem; max-width:1200px; margin:auto; }
+  .hero h1 { font-size:clamp(2.6rem,7vw,5rem); line-height:1.05; margin-bottom:1rem; }
+  .hero h1 span { color:var(--amber); font-style:italic; }
+  .hero p { font-size:1.2rem; max-width:480px; margin-bottom:2rem; opacity:.85; }
+  .btn { display:inline-block; font-family:system-ui,sans-serif; background:var(--amber); color:var(--bg); font-weight:700; padding:.9rem 2rem; border-radius:6px; border:0; cursor:pointer; font-size:1rem; transition:transform .15s,background .3s; }
+  .btn:hover { transform:translateY(-2px); background:var(--cream); }
+  .bottle { width:100%; max-width:320px; margin:auto; filter:drop-shadow(0 20px 40px #0008); animation:float 4s ease-in-out infinite; }
+  @keyframes float { 50% { transform:translateY(-14px); } }
+  section { padding:4.5rem 6%; max-width:1100px; margin:auto; }
+  h2 { font-size:2.2rem; text-align:center; margin-bottom:.5rem; }
+  .sub { text-align:center; opacity:.7; margin-bottom:2.5rem; font-family:system-ui,sans-serif; }
+  .tabs { display:flex; justify-content:center; gap:.6rem; flex-wrap:wrap; margin-bottom:2rem; }
+  .tab { font-family:system-ui,sans-serif; background:transparent; color:var(--cream); border:1px solid #fff3dc55; padding:.55rem 1.2rem; border-radius:999px; cursor:pointer; font-size:.95rem; }
+  .tab.active { background:var(--c); color:var(--bg); border-color:var(--c); font-weight:700; }
+  .flavor { display:grid; grid-template-columns:200px 1fr; gap:2.5rem; align-items:center; background:#2a1a12; border-radius:20px; padding:2.5rem; border-left:6px solid var(--c); }
+  .flavor svg { width:100%; }
+  .flavor h3 { font-size:1.8rem; color:var(--c); margin-bottom:.4rem; }
+  .tags { margin-top:1rem; display:flex; gap:.5rem; flex-wrap:wrap; font-family:system-ui,sans-serif; font-size:.85rem; }
+  .tags span { border:1px solid var(--c); color:var(--c); padding:.2rem .8rem; border-radius:999px; }
+  .story { text-align:center; max-width:700px; }
+  .story p { font-size:1.15rem; opacity:.85; }
+  form { display:flex; gap:.7rem; max-width:520px; margin:auto; flex-wrap:wrap; justify-content:center; }
+  input { flex:1 1 240px; padding:.9rem 1rem; border-radius:6px; border:1px solid #fff3dc44; background:#2a1a12; color:var(--cream); font-size:1rem; }
+  #msg { text-align:center; margin-top:1rem; color:var(--amber); font-family:system-ui,sans-serif; min-height:1.5em; }
+  footer { text-align:center; padding:2.5rem; border-top:1px solid #fff3dc22; opacity:.6; font-family:system-ui,sans-serif; font-size:.9rem; }
+  @media (max-width:760px) { .hero,.flavor { grid-template-columns:1fr; text-align:center; } .flavor svg { max-width:140px; margin:auto; } .tags { justify-content:center; } nav ul { gap:1rem; } }
+</style>
+</head>
+<body>
+<nav>
+  <a href="#" class="logo">Ayden's Potbelly</a>
+  <ul><li><a href="#flavors">Flavors</a></li><li><a href="#story">Story</a></li><li><a href="#stock">Stock Us</a></li></ul>
+</nav>
+
+<header class="hero">
+  <div>
+    <h1>Big sips.<br><span>Zero apologies.</span></h1>
+    <p>Ayden's Potbelly is the drink that's proud of its belly. Rich, bold, and made to be shared.</p>
+    <a href="#flavors" class="btn">Meet the Flavors</a>
+  </div>
+  <svg class="bottle" viewBox="0 0 200 320" aria-label="Potbelly bottle illustration">
+    <rect x="82" y="8" width="36" height="22" rx="4" fill="#c8452d"/>
+    <path d="M86 30 h28 v34 C150 90 172 120 172 175 c0 70 -30 130 -72 130 S28 245 28 175 C28 120 50 90 86 64 z" fill="#f2a33a"/>
+    <path d="M86 30 h28 v34 C150 90 172 120 172 175 c0 70 -30 130 -72 130 S28 245 28 175 C28 120 50 90 86 64 z" fill="none" stroke="#fff3dc" stroke-width="3"/>
+    <rect x="48" y="150" width="104" height="80" rx="10" fill="#1a0f0a"/>
+    <text x="100" y="182" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="bold" fill="#f2a33a">AYDEN'S</text>
+    <text x="100" y="208" text-anchor="middle" font-family="Georgia,serif" font-size="20" font-style="italic" fill="#fff3dc">Potbelly</text>
+    <ellipse cx="68" cy="120" rx="8" ry="26" fill="#fff3dc" opacity=".35" transform="rotate(12 68 120)"/>
+  </svg>
+</header>
+
+<section id="flavors">
+  <h2>The Lineup</h2>
+  <p class="sub">Pick a flavor</p>
+  <div class="tabs" id="tabs"></div>
+  <div class="flavor" id="flavor"></div>
+</section>
+
+<section id="story" class="story">
+  <h2>Our Story</h2>
+  <p>Ayden started mixing drinks in a kitchen with one rule: if it doesn't make you smile and loosen your belt a notch, it isn't done yet. Every bottle is made in small batches with real ingredients and a lot of attitude.</p>
+</section>
+
+<section id="stock">
+  <h2>Want Us On Your Shelf?</h2>
+  <p class="sub">Leave your email and we'll send stockist info.</p>
+  <form id="f">
+    <input type="email" required placeholder="you@yourshop.com">
+    <button class="btn" type="submit">Get Info</button>
+  </form>
+  <p id="msg"></p>
+</section>
+
+<footer>© 2026 Ayden's Potbelly · Drink responsibly, sip proudly.</footer>
+
+<script>
+  const flavors = [
+    { name:'Honey Ginger', color:'#f2a33a', desc:'Warm ginger spice rounded out with wildflower honey. Smooth with a little kick.', tags:['Spicy','Sweet','Best over ice'] },
+    { name:'Blackberry Smoke', color:'#9b5de5', desc:'Dark berries with a whisper of smoked oak. Deep, moody and very drinkable.', tags:['Fruity','Smoky','Best chilled'] },
+    { name:'Citrus Belly', color:'#7bc86c', desc:'Lime, grapefruit and a pinch of salt. Bright and sharp, made for hot days.', tags:['Tart','Fresh','Best with a wedge'] },
+    { name:'Cola Cream', color:'#e07a5f', desc:'Old-school cola meets vanilla cream. Nostalgic, fizzy and a little extra.', tags:['Creamy','Fizzy','Best in a glass'] }
+  ];
+  const tabs = document.getElementById('tabs'), box = document.getElementById('flavor');
+  function show(i) {
+    const f = flavors[i];
+    document.documentElement.style.setProperty('--c', f.color);
+    [...tabs.children].forEach((t, j) => t.classList.toggle('active', i === j));
+    box.innerHTML = `<svg viewBox="0 0 100 160"><rect x="40" y="4" width="20" height="12" rx="3" fill="#c8452d"/><path d="M43 16h14v18c18 14 30 30 30 55 0 35-16 65-37 65S13 124 13 89c0-25 12-41 30-55z" fill="${f.color}" stroke="#fff3dc" stroke-width="2"/><rect x="26" y="78" width="48" height="40" rx="6" fill="#1a0f0a"/><text x="50" y="102" text-anchor="middle" font-family="Georgia" font-size="9" fill="${f.color}" font-style="italic">${f.name.split(' ')[0]}</text></svg>
+      <div><h3>${f.name}</h3><p>${f.desc}</p><div class="tags">${f.tags.map(t => `<span>${t}</span>`).join('')}</div></div>`;
+  }
+  flavors.forEach((f, i) => {
+    const b = document.createElement('button');
+    b.className = 'tab'; b.textContent = f.name; b.onclick = () => show(i);
+    tabs.appendChild(b);
+  });
+  show(0);
+  document.getElementById('f').addEventListener('submit', e => {
+    e.preventDefault();
+    document.getElementById('msg').textContent = "Thanks! We'll be in touch soon. 🍺";
+    e.target.reset();
+  });
+</script>
+</body>
+</html>
